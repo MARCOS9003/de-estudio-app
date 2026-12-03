@@ -1,0 +1,669 @@
+[
+  {
+    "topic": 1,
+    "topic_title": "Funcionamiento de las armas",
+    "puntos_clave": [
+      "**Arma automática.** Se recarga automáticamente y un solo accionamiento del disparador produce varios disparos sucesivos.",
+      "**Arma semiautomática.** Se recarga automáticamente y cada accionamiento del disparador produce un solo disparo.",
+      "**Arma de repetición.** La recarga entre disparos depende de un mecanismo accionado por el tirador.",
+      "**Arma de un solo tiro.** Carece de depósito de municiones y admite un único cartucho para cada disparo.",
+      "**Cañón.** Es el elemento que conduce y estabiliza el proyectil.",
+      "**Escopeta.** El ánima del cañón puede ser lisa o estriada.",
+      "**Rifle.** El ánima de su cañón es estriada.",
+      "**Guardamonte.** Es la pieza que protege el disparador.",
+      "**Choke.** Es el estrangulamiento de la boca de fuego de una escopeta.",
+      "**Rifle semiautomático.** Carece de choke.",
+      "**Seguro manual.** Bloquea el mecanismo de disparo a voluntad del tirador, incluso con el arma montada.",
+      "**Boca de fuego.** Es el extremo del cañón opuesto al alojamiento del cartucho.",
+      "**Arma montada.** Sus mecanismos de disparo y percusión están en disposición de funcionar.",
+      "**Arma alimentada.** Tiene munición en el mecanismo de alimentación.",
+      "**Piezas fundamentales de la escopeta.** La báscula y el cañón tienen esa consideración en el banco.",
+      "**Piezas fundamentales del rifle.** El banco identifica el cerrojo y el cañón. La culata queda fuera de esa clasificación.",
+      "**Elementos de puntería.** El banco los excluye de las piezas fundamentales de la escopeta.",
+      "**Disparo en vacío.** Puede producir la rotura de la aguja percutora.",
+      "**Mecanismo de seguridad.** Su función es evitar los disparos involuntarios.",
+      "**Seguro automático.** Una escopeta de caza semiautomática puede incorporarlo.",
+      "**Posición S.** El banco la identifica como la posición de seguro que impide el disparo.",
+      "**Baqueta.** Es la varilla de limpieza del interior del cañón.",
+      "**Aceite de linaza.** Es el producto que el banco asocia a la limpieza de las partes de madera.",
+      "**Humedad.** La limpieza y el engrase a la mayor brevedad tienen por objeto evitar la oxidación.",
+      "**Custodia de la categoría 2ª.2.** En el domicilio propio y en armero homologado.",
+      "**Vehículo en la vía pública.** Está descartado dejar la escopeta en el maletero hasta el día siguiente.",
+      "**Transporte en vehículo.** Las armas de fuego se transportan descargadas.",
+      "**Guarda.** Las armas se guardan descargadas y sin alimentar.",
+      "**Comprobación de seguridad.** Hay que comprobar que el arma está descargada al cogerla y tratarla siempre como si estuviera cargada.",
+      "**Lugar de limpieza.** El banco señala una habitación del domicilio en la que se esté solo.",
+      "**Arma desconocida.** Evita manipularla si desconoces su funcionamiento.",
+      "**Normas de seguridad.** Buscan evitar disparos fortuitos y los daños que pueden causar.",
+      "**Dedo fuera del disparador.** Es la precaución al coger un arma.",
+      "**Presencia de otras personas.** El arma debe estar descargada cuando haya personas cerca.",
+      "**Dirección segura.** Al cerrar la escopeta, el banco indica mantener la boca de fuego dirigida hacia el suelo.",
+      "**Zona de impacto.** Antes de disparar, debe estar a la vista la zona que puede alcanzar el proyectil."
+    ],
+    "trampas_examen": [
+      "**Automática y semiautomática.** En ambas la recarga es automática. Cuenta los disparos por cada accionamiento. Son varios en la primera y uno en la segunda.",
+      "**Alimentada y montada.** Alimentada describe dónde está la munición. Montada describe el estado de los mecanismos de disparo y percusión.",
+      "**Guardamonte y seguro.** El guardamonte protege físicamente el disparador. El seguro manual bloquea el mecanismo de disparo.",
+      "**Pieza fundamental.** La báscula se asocia a la escopeta y el cerrojo al rifle. El cañón es común a ambos en las respuestas del tema.",
+      "**Transporte y guarda.** El enunciado de guarda añade «sin alimentar» a «descargada». El transporte exige que vaya descargada."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Clasificación por funcionamiento",
+        "columnas": [
+          "Tipo",
+          "Rasgo definitorio"
+        ],
+        "filas": [
+          [
+            "Automática",
+            "Varios disparos por un accionamiento y recarga automática"
+          ],
+          [
+            "Semiautomática",
+            "Un disparo por accionamiento y recarga automática"
+          ],
+          [
+            "De repetición",
+            "Recarga mediante mecanismo accionado por el tirador"
+          ],
+          [
+            "De un solo tiro",
+            "Sin depósito de municiones"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 2,
+    "topic_title": "Categoría de las armas según el vigente Reglamento de Armas",
+    "puntos_clave": [
+      "**Clasificación.** Atiende a la peligrosidad, las características, el destino o uso y, en ocasiones, la licencia que ampara el arma.",
+      "**Ballestas y arcos.** La ballesta está asimilada a escopeta, se encuadra en la 7ª.2 y corresponde a la licencia E. Esa asimilación no se extiende al arco.",
+      "**Prohibición por peligrosidad.** Abarca instrumentos especialmente peligrosos para la integridad física aunque no se enumeren expresamente.",
+      "**Arma de fuego corta.** Cañón de hasta 30 cm o longitud total de hasta 60 cm. Es larga si queda fuera de esa definición.",
+      "**Rayas para el plomeo.** Una escopeta con ese rayado sigue siendo escopeta aunque lleve punzón de un Banco de Pruebas.",
+      "**Categoría 3ª.2.** Incluye escopetas y otras armas de fuego largas de ánima lisa. Las largas lisas del supuesto quedan en la 3ª.",
+      "**Armas reglamentadas.** El banco distingue nueve categorías.",
+      "**Categoría 1ª.** Comprende las armas de fuego cortas, incluidas las pistolas semiautomáticas, las cortas monotiro de calibre .22 y los revólveres.",
+      "**Cañón estriado adaptable.** Se encuadra en la 2ª cuando tiene recámara para cartucho metálico y queda fuera de las armas de guerra.",
+      "**Categoría 2ª.** Para armas largas rayadas de vigilancia y guardería, la subcategoría es la 2ª.1. Para las de caza mayor, la 2ª.2.",
+      "**Categoría 3ª.** Reúne las escopetas y, en otra subcategoría, las armas largas rayadas de calibre 5,6 mm para tiro deportivo.",
+      "**Categoría 3ª.1.** Armas largas rayadas deportivas de 5,6 mm (.22 americano) y percusión anular, sean de un disparo, de repetición o semiautomáticas.",
+      "**Aire o gas, 3ª.3.** Si la energía del proyectil en boca excede de 24,2 J, el arma del supuesto entra en la 3ª.3.",
+      "**Categoría 4ª.1.** Incluye carabinas de repetición y revólveres de doble acción por aire o gas, no asimilados a escopetas. La carabina de repetición de hasta 24,2 J permanece en esta categoría.",
+      "**Categoría 4ª.2.** Incluye las carabinas de un solo tiro, lisas o rayadas, y los revólveres de acción simple, por aire o gas y no asimilados a escopetas.",
+      "**Categoría 5ª.** Es la categoría general de las armas blancas.",
+      "**Rifle semiautomático con cargador de cinco cartuchos.** Esa capacidad, por sí sola, no lo convierte en arma prohibida a particulares.",
+      "**Ballestas.** Se clasifican en la categoría 7ª.2.",
+      "**Armas inutilizadas.** Se clasifican en la categoría 9ª.",
+      "**Armas de alarma.** Se clasifican en la categoría 7ª.6.",
+      "**Rifle semiautomático.** Dispara una vez por cada accionamiento del disparador.",
+      "**Capacidad en arma larga semiautomática.** El rifle con cargador de doce cartuchos del supuesto queda prohibido a particulares porque supera los once cartuchos de capacidad de carga.",
+      "**Capacidad en arma corta semiautomática.** La pistola con cargador de veinticinco cartuchos del supuesto queda prohibida a particulares porque supera los veintiún cartuchos de capacidad de carga.",
+      "**Automática transformada en semiautomática.** Sigue prohibida a particulares.",
+      "**Escopeta de 20 mm.** En el banco se clasifica como arma de guerra. La medida del supuesto se expresa en milímetros.",
+      "**Armas de guerra.** Los particulares tienen prohibidas su adquisición, tenencia y uso, sin posibilidad de legalizarlas a su nombre.",
+      "**Armas de fuego automáticas.** Se clasifican como armas de guerra.",
+      "**Silenciadores y puñales.** Ambas opciones figuran como prohibidas en ese supuesto.",
+      "**Modificación sustancial sin autorización.** El arma resultante está prohibida si se alteran las características de fabricación u origen sin la autorización reglamentaria de modelo o prototipo.",
+      "**Arma larga con cañones recortados.** Está prohibida a particulares. El supuesto recoge la excepción de los funcionarios especialmente habilitados.",
+      "**Arma con arma blanca incorporada.** La prohibición alcanza la combinación con un arma de fuego real o simulada.",
+      "**Arma bajo apariencia de otro objeto.** El banco la clasifica como prohibida.",
+      "**Armas blancas prohibidas del supuesto.** Lo son los puñales y los machetes del Ejército para desollar la caza.",
+      "**Miras telescópicas en 2ª.2.** El banco admite su uso en esa categoría.",
+      "**Miras telescópicas en 3ª.2.** El banco admite su uso en esa categoría.",
+      "**Alojamiento en la culata.** La prohibición alcanza el dispositivo para una pistola u otra arma, incluida la navaja del supuesto. La compra legal en Francia no permite su legalización en España.",
+      "**Puñales.** Figuran entre las armas blancas prohibidas.",
+      "**Cuchillo de monte del supuesto.** Con dos filos, punta y hoja de 20 cm, se clasifica como arma blanca permitida.",
+      "**Navajas automáticas.** Figuran entre las armas prohibidas.",
+      "**Rompecabezas.** Está prohibido también como instrumento auxiliar de caza mayor.",
+      "**Silenciadores en caza mayor.** El número permitido con un arma larga rayada es cero.",
+      "**Cartuchería prohibida a particulares.** Incluye balas perforantes, explosivas e incendiarias.",
+      "**Proyectiles dum-dum.** Su munición está prohibida a particulares."
+    ],
+    "trampas_examen": [
+      "**Arma corta.** Basta con que el cañón mida como máximo 30 cm o que la longitud total sea de como máximo 60 cm. El «o» incluye los valores límite.",
+      "**Caza mayor y tiro deportivo.** La larga rayada de caza mayor es 2ª.2. La larga rayada deportiva de 5,6 mm y percusión anular es 3ª.1.",
+      "**Rayas para el plomeo y cañón estriado adaptable.** La escopeta del primer supuesto sigue en 3ª.2. El cañón estriado del segundo, con recámara para cartucho metálico y fuera de guerra, entra en 2ª.",
+      "**24,2 J exactos.** «No excede» incluye la igualdad. «Excede» sitúa la carabina del supuesto en 3ª.3.",
+      "**Aire o gas, 4ª.1 y 4ª.2.** Repetición y doble acción se asocian a 4ª.1. Monotiro y acción simple se asocian a 4ª.2.",
+      "**Armas reglamentadas.** Las categorías tratadas del 1 al 7 conviven con la 8ª, citada en circulación, y la 9ª, de armas inutilizadas.",
+      "**Calibre 20 mm.** El supuesto de arma de guerra indica milímetros. Lee la unidad antes de asociar el número con una escopeta de caza."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Categorías 1ª a 7ª en el banco",
+        "columnas": [
+          "Categoría",
+          "Armas y distinciones examinadas"
+        ],
+        "filas": [
+          [
+            "1ª",
+            "Armas de fuego cortas, incluidas pistolas semiautomáticas, cortas monotiro .22 y revólveres"
+          ],
+          [
+            "2ª.1",
+            "Armas largas rayadas para vigilancia y guardería"
+          ],
+          [
+            "2ª.2",
+            "Largas rayadas para caza mayor y cañones estriados adaptables con recámara para cartuchos metálicos fuera de guerra"
+          ],
+          [
+            "3ª.1",
+            "Largas rayadas deportivas de 5,6 mm y percusión anular"
+          ],
+          [
+            "3ª.2",
+            "Escopetas y otras armas de fuego largas de ánima lisa"
+          ],
+          [
+            "3ª.3",
+            "Aire o gas con energía del proyectil en boca superior a 24,2 J"
+          ],
+          [
+            "4ª.1",
+            "En los casos de aire o gas del tema, carabinas de repetición y revólveres de doble acción no asimilados a escopetas"
+          ],
+          [
+            "4ª.2",
+            "En los casos de aire o gas del tema, carabinas de un solo tiro y revólveres de acción simple no asimilados a escopetas"
+          ],
+          [
+            "5ª",
+            "Armas blancas en general"
+          ],
+          [
+            "6ª.2",
+            "Armas de fuego cuyo modelo o año de fabricación es anterior al 1 de enero de 1890 y sus reproducciones, con la excepción de las que puedan disparar munición de armas de guerra o prohibidas"
+          ],
+          [
+            "7ª.2",
+            "Ballestas"
+          ],
+          [
+            "7ª.3",
+            "Armas para lanzar cabos"
+          ],
+          [
+            "7ª.6",
+            "Armas de alarma"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 3,
+    "topic_title": "Circulación, revista y transferencias de armas",
+    "puntos_clave": [
+      "**Guía de circulación.** Ampara el traslado entre dos lugares sin licencia ni guía de pertenencia de las armas de 2ª y 3ª, incluidas las escopetas del supuesto.",
+      "**Compra en otra localidad.** Expide la guía de circulación la Intervención de Armas del lugar de compra.",
+      "**Traslado personal con documentación.** Quien transporta su escopeta con la licencia y la guía de pertenencia correspondientes queda dispensado de la guía de circulación en ese supuesto.",
+      "**Expedición de la guía de circulación.** Corresponde a la Intervención de Armas y Explosivos.",
+      "**Báscula de escopeta.** Su envío a reparar entre localidades exige guía de circulación porque es un componente esencial.",
+      "**Categorías 3ª y 8ª.** Para el traslado entre localidades sin licencia ni guía de pertenencia, ambas requieren guía de circulación en el supuesto.",
+      "**Carabina de aire comprimido.** En ese traslado sin licencia ni guía de pertenencia, exige guía de circulación cuando la energía cinética del proyectil en boca excede de 24,2 J.",
+      "**Escopetas y largas rayadas.** Ambas requieren guía de circulación para el traslado entre localidades sin licencia ni guía de pertenencia.",
+      "**Envío a reparar a otra localidad.** La guía de circulación basta como documento de acompañamiento del arma en ese supuesto.",
+      "**Envasado.** Las armas reglamentadas de cualquier categoría y sus componentes esenciales acabados circulan en envases acondicionados para un traslado seguro.",
+      "**Armas y cartuchería en expedición.** Está prohibido enviar armas cargadas o armas junto con cartuchería que puedan utilizar, incluso si se envían a reparar.",
+      "**Precintado de armas largas estriadas.** Lo realiza la Intervención de Armas de la Guardia Civil o un armero autorizado.",
+      "**Destinatarios distintos.** Se exigen envases diferentes aunque las dos fábricas estén en la misma localidad.",
+      "**Rifle y escopeta en expedición.** El banco exige separar las armas de cañón estriado de las escopetas de caza.",
+      "**Correo.** El banco excluye el envío postal de la escopeta para su reparación.",
+      "**Diez días.** Plazo para personarse en la Intervención de Armas y solicitar la guía de pertenencia tras comprar una escopeta en otra localidad.",
+      "**Envío de una escopeta a reparar.** Si el titular no la lleva personalmente, se remite a través de una empresa de transportes.",
+      "**Rifle recién comprado en otra localidad.** Sin guía de pertenencia, corresponde el envío por una empresa de transportes al lugar de residencia.",
+      "**Declaración del contenido.** Debe constar en la documentación y en el propio paquete, con caracteres suficientemente claros.",
+      "**Recepción en la Intervención.** Para retirar la escopeta hay que presentar la licencia o el documento que autoriza su adquisición.",
+      "**Armas de concurso.** Su revista es cada cinco años. La afirmación que les atribuye tres años es falsa.",
+      "**Revista de la 2ª categoría.** Se pasa cada cinco años.",
+      "**Revista de la 3ª categoría.** Se pasa cada cinco años, también en el caso de la escopeta de caza.",
+      "**Presentación del arma.** Es imprescindible para la revista en la Intervención de Armas o en el puesto de la Guardia Civil.",
+      "**Dos revistas consecutivas omitidas.** Dan lugar a la anulación y retirada de la guía de pertenencia y a la apertura de expediente sancionador.",
+      "**Mes de revista de la escopeta.** Coincide con el mes de renovación de la licencia.",
+      "**Revista por tercero.** El familiar u otro representante con licencia necesita autorización escrita del titular para presentar el arma.",
+      "**Anotación de la revista.** La realiza el interventor de Armas.",
+      "**Omisión de la revista.** Constituye una infracción administrativa. El Tema 5 la califica de leve.",
+      "**Revista de ballestas.** Cada cinco años, igual que las escopetas.",
+      "**Cuarta categoría.** Las carabinas de aire de 4ª y las carabinas de repetición por gas del supuesto, no asimiladas a escopetas, quedan exentas de revista.",
+      "**Revista de cañón estriado adaptable.** Con recámara para cartucho metálico y adaptable a una escopeta de caza, pasa revista cada cinco años.",
+      "**Aire comprimido por encima de 24,2 J.** La carabina debe pasar revista. En el Tema 2, ese umbral la sitúa en 3ª.3.",
+      "**Requisitos del adquirente.** Debe tener la licencia, tarjeta o certificado de inutilización que corresponda cuando el Reglamento lo exija. Para comprar un arma de fuego necesita la licencia correspondiente.",
+      "**Guía de pertenencia en la enajenación.** El particular que transmite el arma entrega su guía en la Intervención de Armas.",
+      "**Comunicación de la enajenación.** La venta o transmisión del supuesto se comunica siempre a la Intervención de Armas correspondiente.",
+      "**Documento del comprador.** En la enajenación entre particulares se expide una nueva guía de pertenencia al comprador.",
+      "**Préstamo de caza.** Tanto los españoles como los extranjeros residentes del supuesto pueden prestar estas armas a quien tenga la licencia de armas correspondiente y licencia de caza.",
+      "**Cesión.** El cesionario debe contar con la licencia de armas correspondiente.",
+      "**Préstamo para caza.** Su duración máxima es de quince días.",
+      "**Cesión temporal.** Se documenta por escrito, con fecha y firma.",
+      "**Guía durante el préstamo.** Las escopetas y demás armas de caza se prestan acompañadas de sus guías de pertenencia.",
+      "**Requisito de custodia.** Para obtener la guía de pertenencia debe acreditarse el cumplimiento de las medidas de seguridad de custodia."
+    ],
+    "trampas_examen": [
+      "**Circulación y pertenencia.** En el traslado personal del supuesto bastan la licencia y la guía de pertenencia. La guía de circulación ampara el traslado sin ellas en los casos indicados.",
+      "**Autoridad de origen.** En una compra fuera del domicilio, busca la Intervención del lugar de compra para la guía de circulación y el plazo de diez días para personarse por la de pertenencia.",
+      "**Destino y localidad.** Dos fábricas en la misma ciudad siguen siendo dos destinatarios. Un rifle estriado y una escopeta también requieren separación en el supuesto.",
+      "**Tres o cinco años.** Cinco es la clave para armas de concurso. También son cinco para las escopetas, las ballestas y los cañones adaptables citados.",
+      "**Una vs. dos revistas omitidas.** La omisión constituye infracción leve según el Tema 5. Dos omisiones consecutivas causan retirada y anulación de la guía, expediente y depósito.",
+      "**Préstamo y venta.** El préstamo de caza conserva la guía del arma y exige escrito fechado y firmado. En venta entre particulares se entrega la guía anterior y se expide una nueva al comprador."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Revistas",
+        "columnas": [
+          "Supuesto",
+          "Periodicidad o actuación"
+        ],
+        "filas": [
+          [
+            "Armas de concurso",
+            "Cinco años"
+          ],
+          [
+            "Armas de 2ª, incluido el cañón adaptable estriado del supuesto",
+            "Cinco años"
+          ],
+          [
+            "Armas de 3ª, incluidas escopetas y carabinas de aire de más de 24,2 J",
+            "Cinco años"
+          ],
+          [
+            "Ballestas",
+            "Cinco años"
+          ],
+          [
+            "Carabina de 4ª del supuesto",
+            "Exenta"
+          ],
+          [
+            "Escopeta",
+            "En el mes correspondiente a la renovación de la licencia"
+          ],
+          [
+            "Dos omisiones consecutivas",
+            "Anulación y retirada de la guía, expediente y depósito"
+          ]
+        ]
+      },
+      {
+        "titulo": "Otros plazos",
+        "columnas": [
+          "Supuesto",
+          "Plazo"
+        ],
+        "filas": [
+          [
+            "Presentarse por la guía de pertenencia tras comprar escopeta en otra localidad",
+            "Diez días"
+          ],
+          [
+            "Préstamo para la caza",
+            "Quince días como máximo"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 4,
+    "topic_title": "Documentación para la tenencia y uso de armas",
+    "puntos_clave": [
+      "**Rifle automático.** La licencia D no puede ampararlo porque se clasifica como arma de guerra prohibida a particulares.",
+      "**Edad mínima de la licencia.** Son 18 años. Para poseer un rifle de caza mayor se exige además la licencia D.",
+      "**Licencia D por persona.** Solo se puede poseer una.",
+      "**Documentación en caza mayor.** El titular lleva la licencia D y la guía de pertenencia del arma que use.",
+      "**Español residente en Francia.** El banco admite la expedición de una licencia de armas en ese supuesto.",
+      "**Escopeta inscrita como colección.** La inscripción en el Libro-Registro de coleccionista impide destinarla a la caza, aunque su propietario tenga licencia E.",
+      "**Escopeta de caza.** La licencia correspondiente en el banco es la E.",
+      "**Alzas y miras de caza mayor.** La titularidad de la licencia D es el requisito que identifica el banco para tener y usar las adaptables a estas armas.",
+      "**Arma combinada.** Lleva una guía de pertenencia que se determina por el arma de mayor peligrosidad.",
+      "**Escopeta y rifle de caza mayor.** La persona propietaria necesita E para la escopeta y D para el rifle.",
+      "**Pérdida, destrucción, robo o sustracción del arma.** En 2ª y 3ª se entrega su guía de pertenencia a la Intervención de Armas.",
+      "**Pérdida, destrucción, robo o sustracción de la licencia.** Puede solicitarse una autorización temporal de uso de armas en la Intervención de Armas.",
+      "**Autorización temporal de uso.** Al solicitar una nueva concesión antes de caducar la licencia, la Intervención puede expedirla por tres meses y exclusivamente para el uso.",
+      "**Armas con guía de pertenencia.** Cada arma de 2ª.2, 3ª.2, 3ª.3, 7ª.2 o 7ª.3 tiene su propia guía. El umbral de 3ª.3 es una energía en boca superior a 24,2 J.",
+      "**Una guía por arma.** Cada guía de pertenencia reseña una sola arma, también cuando se trata de escopetas.",
+      "**Cuándo acompaña la guía.** En el uso, el depósito y el transporte del arma.",
+      "**Arcos.** El banco los exceptúa de la guía de pertenencia.",
+      "**Pistola lanzabengalas.** El banco la exceptúa de la guía de pertenencia.",
+      "**Datos de la guía.** Recoge DNI, datos personales, datos de la licencia y la reseña completa del arma.",
+      "**Licencia D.** Ampara las armas largas rayadas utilizables para caza mayor.",
+      "**Cañón estriado adaptable.** Requiere licencia D si tiene recámara para cartucho metálico y no se clasifica como arma de guerra.",
+      "**Tiro deportivo de 3ª.1.** La licencia E ampara las armas largas rayadas de 5,6 mm (.22 americano) y percusión anular de los tipos citados en el banco.",
+      "**Ballestas de 7ª.2.** Se amparan con licencia E.",
+      "**Categorías de la licencia E.** Ampara la 3ª, la 7ª.2 y la 7ª.3.",
+      "**Límites de la licencia E.** Hasta seis escopetas, hasta seis armas largas rayadas de tiro deportivo y hasta doce armas en total.",
+      "**Carabinas de aire en el supuesto de licencia D.** La D ampara cero. Para las de 4ª categoría, la documentación indicada es la tarjeta de armas expedida por la alcaldía.",
+      "**Viaje por la Unión Europea.** El titular que viaja con sus armas de fuego debe portar la Tarjeta Europea de Armas.",
+      "**Vigencia de la Tarjeta Europea.** Es de cinco años.",
+      "**Armas en la Tarjeta Europea.** Figuran las que su titular lleve o utilice.",
+      "**Dedicación a la caza al pedir la E.** La licencia de caza en vigor sirve para acreditarla.",
+      "**Titulares de la Tarjeta Europea.** Se puede expedir a españoles y extranjeros residentes en España.",
+      "**Renovación de la Tarjeta Europea.** Hay que mantener la titularidad de las armas amparadas.",
+      "**Autorización especial de menores.** Es válida hasta la mayoría de edad.",
+      "**Menores y arma larga rayada.** El mínimo del supuesto para utilizarla en caza mayor o tiro deportivo es de 16 años.",
+      "**Menores y 3ª.2 o 3ª.3.** La edad mínima de uso en el supuesto es de 14 años.",
+      "**Acompañamiento de menores.** Para 2ª.2 y 3ª, acompaña una persona mayor de edad con D, E o F, comprometida previamente a acompañar y vigilar en cada cacería o acto deportivo.",
+      "**Titularidad de una escopeta.** Un menor no puede ser titular, aunque exista una autorización especial de uso.",
+      "**Validez de D y E en los casos de 50 a 62 años del banco.** Cinco años. El visado trienal empieza a partir de los 67.",
+      "**Licencia E a los 17 años.** El número de licencias que puede tener es cero, porque la edad mínima es de 18 años.",
+      "**Firma de la autorización especial de menores.** Firman el interesado y quien ejerce la patria potestad o tutela.",
+      "**Visado a partir de 67 años.** En las edades de 68, 71 y 72 de los supuestos, D y E duran cinco años con visado cada tres años.",
+      "**Resolución de una solicitud de licencia.** El plazo del banco es de tres meses.",
+      "**Mantenimiento de requisitos.** Condiciona la vigencia de la licencia. La Administración puede comprobarlo en cualquier momento y revocar la licencia si dejan de cumplirse.",
+      "**Período máximo de revocación.** El banco fija dos años.",
+      "**Pruebas de capacitación.** Evalúan el conocimiento de las armas, su cuidado y conservación, y la habilidad para su manejo y utilización.",
+      "**Expedición de la guía de pertenencia.** Compete al interventor de Armas.",
+      "**Solicitud de licencia D.** Se adjuntan el certificado de antecedentes penales y el informe de aptitudes psicofísicas.",
+      "**Solicitud de licencia E.** Certificado de antecedentes penales vigente, informe de aptitudes psicofísicas y acreditación de dedicación real a la caza o al deporte. El certificado del alcalde queda fuera de lo obligatorio."
+    ],
+    "trampas_examen": [
+      "**Licencias D y E.** D corresponde a la larga rayada de caza mayor. E cubre 3ª, 7ª.2 y 7ª.3. La ballesta y la escopeta van con E.",
+      "**Licencia y guía.** Una licencia puede amparar varias armas dentro de sus límites. Una guía de pertenencia reseña una sola arma.",
+      "**Pérdida del arma o de la licencia.** Al perderse el arma de 2ª o 3ª se entrega su guía. Al perderse la licencia puede solicitarse una autorización temporal de uso.",
+      "**Validez, visado y autorización temporal.** Para las edades de visado indicadas, la licencia sigue teniendo cinco años de validez y se visa cada tres años. La autorización temporal vale tres meses.",
+      "**Autorización de menor y titularidad.** El uso sujeto a autorización especial y acompañamiento puede empezar a los 14 o 16 años según la categoría. La licencia se expide a partir de los 18.",
+      "**Dos plazos de tres meses.** Uno es la duración de la autorización temporal de uso. El otro es el plazo para resolver la solicitud de licencia."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Validez y plazos",
+        "columnas": [
+          "Documento o trámite",
+          "Plazo",
+          "Condición"
+        ],
+        "filas": [
+          [
+            "Licencia D o E",
+            "Cinco años",
+            "Validez en los supuestos del banco"
+          ],
+          [
+            "Visado de D o E",
+            "Cada tres años",
+            "A partir de 67 años"
+          ],
+          [
+            "Tarjeta Europea de Armas",
+            "Cinco años",
+            "Para renovar, mantener la titularidad de las armas amparadas"
+          ],
+          [
+            "Autorización temporal de uso",
+            "Tres meses",
+            "Al solicitar nueva concesión antes de caducar la licencia"
+          ],
+          [
+            "Autorización especial de menores",
+            "Hasta la mayoría de edad",
+            "Uso en las condiciones de la autorización y bajo acompañamiento"
+          ],
+          [
+            "Solicitud de licencia",
+            "Tres meses",
+            "Plazo de resolución"
+          ]
+        ]
+      },
+      {
+        "titulo": "Licencias y guías",
+        "columnas": [
+          "Documento",
+          "Ámbito",
+          "Límite examinado"
+        ],
+        "filas": [
+          [
+            "D",
+            "Largas rayadas de caza mayor y cañón estriado adaptable del supuesto",
+            "Una licencia D por persona"
+          ],
+          [
+            "E",
+            "Categorías 3ª, 7ª.2 y 7ª.3",
+            "Hasta seis escopetas, seis largas rayadas de tiro deportivo y doce armas en total"
+          ],
+          [
+            "Guía de pertenencia",
+            "2ª.2, 3ª.2, 3ª.3, 7ª.2 y 7ª.3 en los supuestos del tema",
+            "Una por arma"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 5,
+    "topic_title": "Régimen sancionador",
+    "puntos_clave": [
+      "**Dos vías.** Los hechos en materia de armas pueden constituir una infracción penal o una infracción administrativa.",
+      "**Clases administrativas.** El banco distingue muy graves, graves y leves.",
+      "**Autoridades sancionadoras e instructoras.** Figuran la Dirección General de la Guardia Civil, la Delegación del Gobierno y la alcaldía.",
+      "**Prescripción de la infracción leve.** Tres meses.",
+      "**Prescripción de la infracción grave.** Un año.",
+      "**Prescripción de la infracción muy grave.** Dos años.",
+      "**Prescripción de la sanción leve.** Un año.",
+      "**Prescripción de la sanción grave.** Dos años.",
+      "**Prescripción de la sanción muy grave.** Cuatro años.",
+      "**Ejecutividad de la sanción.** Comienza cuando la resolución adquiere firmeza en vía administrativa.",
+      "**Un mismo hecho.** El banco descarta imponer por él una sanción penal y otra administrativa.",
+      "**Almacenamiento sin autorización de armas largas.** Es muy grave en los supuestos de arma larga rayada o de ánima lisa, si el hecho queda en vía administrativa.",
+      "**Seguridad general en el almacenamiento de armas largas rayadas.** La omisión o insuficiencia de las medidas obligatorias se califica como muy grave en el supuesto general.",
+      "**Escopeta sin guía de pertenencia.** La clave descarta «gravísima» y «leve», las dos calificaciones que ofrece esa pregunta.",
+      "**Multa muy grave en el banco.** De 30.050,61 a 601.012,10 euros.",
+      "**Ballestas y armas para lanzar cabos.** Repararlas o almacenarlas sin autorización es grave en los supuestos del banco.",
+      "**Armas sujetas a licencia E.** Es grave omitir las medidas de seguridad obligatorias o aplicarlas de forma insuficiente en el almacenamiento o la circulación.",
+      "**Almacenamiento por particulares.** A las faltas de seguridad descritas en el domicilio o el lugar de uso de armas largas rayadas o lisas se les aplica la calificación grave.",
+      "**Impedir controles.** Es grave obstaculizar los controles de la autoridad sobre tenencia, utilización o almacenamiento.",
+      "**Categorías 2ª.2 y 3ª.2.** Es grave adquirir, tener, ceder o enajenar estas armas sin la licencia o autorización exigida.",
+      "**Datos falsos.** Alegar datos falsos para obtener una licencia es grave, igual que declarar un domicilio falso para documentar la escopeta del supuesto.",
+      "**Seguridad durante el uso.** Es grave omitir o aplicar insuficientemente las precauciones obligatorias para proteger a personas o cosas al usar un arma de fuego reglamentaria.",
+      "**Porte en espacios públicos.** Es grave portar armas en establecimientos públicos o lugares de reunión, concentración, recreo o esparcimiento si el lugar carece de habilitación.",
+      "**Arma larga rayada de 2ª.2 sin armero o caja fuerte.** Es grave cuando se tiene en el domicilio sin esa custodia.",
+      "**Escopeta con licencia caducada.** La tenencia es grave en el supuesto en que han transcurrido solo veinte días desde la caducidad.",
+      "**Negativa a la Policía Nacional.** Es grave negarse a presentar el rifle y sus documentos cuando los requiere.",
+      "**Multa grave en el banco.** De 300,51 a 30.050,61 euros.",
+      "**Ballestas sin licencia o autorización.** La adquisición, tenencia, cesión o enajenación por particulares es leve en los supuestos indicados.",
+      "**Documentación destruida, perdida o sustraída.** Omitir el aviso a la Guardia Civil se califica como leve.",
+      "**Declaraciones obligatorias.** Omitirlas se califica como leve.",
+      "**Revistas omitidas.** La omisión de la revista se califica como leve.",
+      "**Multa leve en el banco.** Hasta 300,51 euros.",
+      "**Retirada de armas.** Implica la desposesión y la prohibición de adquirir y tener otras.",
+      "**Establecimientos públicos y lugares de reunión.** El banco considera ilícito llevar o usar armas en esos lugares.",
+      "**Recortar cañones en casa.** Está prohibido aunque la escopeta se dedique exclusivamente a la caza.",
+      "**Cargador de arma corta de 25 cartuchos sin autorización.** Además del expediente, la clave incluye la incautación de los cargadores y la retirada de todas las licencias."
+    ],
+    "trampas_examen": [
+      "**Prescripción de infracción y sanción.** Infracciones de leve a muy grave prescriben a los tres meses, al año y a los dos años. Sanciones de leve a muy grave prescriben al año, a los dos años y a los cuatro años.",
+      "**Almacenamiento general y custodia particular.** El supuesto general de armas largas rayadas trata la omisión o insuficiencia como muy grave. La custodia de un particular en el domicilio o lugar de uso tiene los supuestos graves descritos.",
+      "**Ballesta y verbo.** Reparar o almacenar sin autorización se califica como grave. Adquirir, tener, ceder o enajenar sin la autorización o licencia correspondiente se califica como leve.",
+      "**Omisión e insuficiencia.** En los supuestos de seguridad citados se sancionan tanto la falta total de medidas como su aplicación insuficiente.",
+      "**Escopeta sin guía y escopeta con licencia caducada.** La primera pregunta solo permite descartar «gravísima» y «leve». La segunda marca expresamente «grave» incluso si han pasado veinte días.",
+      "**Retirada e incautación.** En el caso del cargador de 25 cartuchos, la clave incluye tanto la retirada de licencias como la incautación del cargador."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Infracciones, sanciones y multas del banco",
+        "columnas": [
+          "Clase",
+          "Ejemplos",
+          "Prescripción de la infracción",
+          "Prescripción de la sanción",
+          "Multa"
+        ],
+        "filas": [
+          [
+            "Leve",
+            "Omitir la revista o el aviso sobre la documentación. Adquirir o tener ballestas sin licencia en los supuestos indicados.",
+            "Tres meses",
+            "Un año",
+            "Hasta 300,51 €"
+          ],
+          [
+            "Grave",
+            "Impedir controles. Custodia particular deficiente. Reparar o almacenar ballestas sin autorización.",
+            "Un año",
+            "Dos años",
+            "De 300,51 a 30.050,61 €"
+          ],
+          [
+            "Muy grave",
+            "Almacenamiento sin autorización de las armas largas de los supuestos. Omisión o insuficiencia de la seguridad en el almacenamiento general de largas rayadas.",
+            "Dos años",
+            "Cuatro años",
+            "De 30.050,61 a 601.012,10 €"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 6,
+    "topic_title": "Reparación, prueba y depósito de armas",
+    "puntos_clave": [
+      "**Quién puede reparar.** La industria fabricante del arma o un armero autorizado por la Intervención, con establecimiento abierto e inscrito en su registro.",
+      "**Documento de recepción para reparar.** Se admite la guía de pertenencia o, cuando procede su sustitución, la guía de circulación.",
+      "**Devolución de la guía de pertenencia.** Vuelve al propietario en el momento de retirar el arma de la armería.",
+      "**Entrega personal para reparar.** El titular puede llevar el arma al establecimiento autorizado con la guía de pertenencia y la licencia correspondiente.",
+      "**Envío desde otra localidad.** Si el propietario no la lleva personalmente, la guía de circulación de la Intervención de origen o de su demarcación sustituye a la de pertenencia.",
+      "**Custodia de la guía durante la reparación.** El titular se la entrega al armero, que la conserva hasta que termine la reparación y se retire el arma.",
+      "**Cambios de características, estructura o calibre.** Si alteran un arma de caza, siempre se exige conocimiento de la Intervención.",
+      "**Reparación con cambio de calibre.** El banco acepta el caso de arma de caza con aprobación del Banco Oficial de Pruebas y aviso a la Intervención, y el de cambio efectuado por el fabricante que presenta la documentación técnica en su demarcación.",
+      "**Modificación sustancial o de estructura.** Exige el conocimiento de la Intervención y, cuando corresponda, aprobación del Ministerio de Defensa o de un Banco Oficial de Pruebas.",
+      "**Cambio de calibre de un arma de guerra.** En ese caso el organismo que debe aprobarlo es el Ministerio de Defensa.",
+      "**Interesado que prueba el arma.** Debe poseer la licencia correspondiente en vigor. Los comerciantes autorizados no pueden dejar armas a prueba sin ella.",
+      "**Quién deja un arma a prueba.** Fabricantes y comerciantes autorizados, así como sus representantes.",
+      "**Prueba en la localidad de residencia.** El documento del comerciante vale cinco días en ese supuesto.",
+      "**Datos del documento de prueba.** Incluye reseña del arma, licencia, lugar de la prueba y plazo de validez. Lo visa la Intervención.",
+      "**Lugares de prueba.** Se admiten campos de federaciones, polígonos, campos y galerías de tiro autorizados, y terrenos cinegéticos controlados.",
+      "**Prueba de un arma de caza.** El banco admite la prueba si la persona tiene la licencia correspondiente y el arma se la deja un comerciante autorizado.",
+      "**Forma del documento de prueba.** Es personal e intransferible, se ajusta al modelo oficial y requiere visado de la Intervención de Armas.",
+      "**Prueba en la vía pública.** Está excluida.",
+      "**Depósito por fallecimiento.** Herederos o albaceas lo hacen tan pronto conozcan la obligación y, en todo caso, dentro de los seis meses siguientes al fallecimiento.",
+      "**Cese de habilitación o caducidad de la licencia.** Corresponde depositar inmediatamente las armas y sus guías de pertenencia.",
+      "**Dos revistas consecutivas omitidas.** Se retira y anula la guía de pertenencia, y se deposita el arma.",
+      "**Armas depositadas por fallecimiento.** Quedan a disposición de los herederos durante un año, plazo que tienen para enajenarlas.",
+      "**Documento que acompaña el depósito.** La guía de pertenencia del arma, también en caso de fallecimiento del titular.",
+      "**Extravío de la licencia.** Se depositan las armas y las guías de pertenencia.",
+      "**Extravío de la guía.** Se depositan las armas que amparaban las guías extraviadas.",
+      "**Depósito voluntario para subasta.** El titular no puede usar la Intervención para depositar un arma con ese fin.",
+      "**Depósito voluntario para chatarra.** El titular sí puede depositar un arma para su reducción a chatarra.",
+      "**Intervención de Armas.** Es el lugar donde se depositan las armas del titular fallecido.",
+      "**Guía anulada.** El arma se deposita de inmediato en la Intervención de Armas.",
+      "**Retirada por infracción de caza.** La posibilidad de que el dueño recupere el arma queda prevista en el banco.",
+      "**Arma retirada por infracción de caza sin recuperación.** Si el titular no desea recuperarla, corresponde destruirla.",
+      "**Vencimiento de los plazos del depósito.** Las armas que no se enajenan, recuperan o transfieren en el plazo aplicable se destruyen en los supuestos generales del banco.",
+      "**Armas importadas no retiradas del aeropuerto.** Tras el despacho aduanero se depositan en la Intervención, a disposición del interesado durante un máximo de un año.",
+      "**Valor histórico acreditado.** Al transcurrir un año de depósito, el destino que indica el banco es la enajenación por subasta pública."
+    ],
+    "trampas_examen": [
+      "**Guía para reparar.** Si lleva el arma el titular, presenta la de pertenencia junto con la licencia. En el envío desde otra localidad que describe el banco, la de circulación sustituye a la de pertenencia.",
+      "**Recepción y devolución.** La armería conserva la guía de pertenencia durante la reparación y la devuelve al retirar el arma.",
+      "**Documento de prueba.** El fabricante, el comerciante autorizado o su representante lo expide. La Intervención lo visa. Es personal e intransferible.",
+      "**Seis meses y un año.** Seis meses es el límite para depositar tras el fallecimiento. Un año es el plazo a disposición de los herederos una vez depositadas las armas.",
+      "**Caducidad o guía anulada.** En ambos casos el depósito es inmediato. El límite de seis meses corresponde al fallecimiento.",
+      "**Chatarra, destrucción y subasta.** Se admite el depósito voluntario para chatarra. La subasta del supuesto de patrimonio histórico es una excepción al destino general de destrucción."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Plazos de prueba y depósito",
+        "columnas": [
+          "Supuesto",
+          "Plazo"
+        ],
+        "filas": [
+          [
+            "Documento de prueba en la localidad de residencia",
+            "Cinco días"
+          ],
+          [
+            "Depósito tras fallecimiento",
+            "Al conocer la obligación y como máximo dentro de seis meses del fallecimiento"
+          ],
+          [
+            "Armas depositadas a disposición de los herederos",
+            "Un año"
+          ],
+          [
+            "Cese de habilitación, caducidad o anulación de guía",
+            "Depósito inmediato"
+          ],
+          [
+            "Armas importadas no retiradas del aeropuerto tras el despacho",
+            "Depósito a disposición del interesado durante un máximo de un año"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "topic": 7,
+    "topic_title": "Armas de colección",
+    "puntos_clave": [
+      "**Fecha límite de la 6ª.2.** La fecha de referencia del banco es el 1 de enero de 1890. El supuesto con el 1 de enero de 1899 es falso, aun cuando enuncie la excepción de la munición de armas de guerra o prohibidas.",
+      "**Uso de avancarga y restantes armas de 6ª.2.** El banco exige un certificado de un Banco Oficial de Pruebas para cada arma y una autorización especial.",
+      "**Arma antigua.** Su modelo o año de fabricación es anterior al 1 de enero de 1890.",
+      "**Reproducción para poseer como coleccionista.** Se documenta por inscripción en el Libro-Registro de coleccionista cuando no se destina al uso.",
+      "**Antigüedad y autoridad.** Es falsa la afirmación que atribuye a la Dirección General de la Guardia Civil la fijación de la antigüedad.",
+      "**Custodia de reproducciones cortas.** Se guardan completas en cajas fuertes, armarios o armeros con al menos clase III de la norma UNE EN 1143-1.",
+      "**Uso excepcional.** Las antiguas, reproducciones y asimiladas capaces de hacer fuego solo se pueden usar en el supuesto de prácticas en campos, galerías o polígonos de tiro controlados, con autorización especial previa.",
+      "**Reproducción.** Copia un original y reúne sus características, aptitudes y posibilidades de uso.",
+      "**Réplica.** La apariencia o los rasgos externos del objeto pueden confundir sobre su auténtica naturaleza.",
+      "**Reproducción corta antigua.** El límite de adquisición del banco es de cien cartuchos anuales por arma corta.",
+      "**Reproducción larga antigua.** En depósito, el límite del banco es de doscientos cartuchos.",
+      "**Cartucho de percusión central.** El banco sitúa el comienzo de su uso en 1868, frente al cartucho de pólvora ya conocido a mediados del siglo XVI.",
+      "**Primer ejército con revólveres.** El banco identifica al estadounidense.",
+      "**Primera arma de repetición de cartucho metálico reglamentaria en España.** Fue el revólver del sistema Lafaucheaux.",
+      "**Devolución tras infracción de caza.** Acordada por la autoridad, el depósito a disposición del particular dura como máximo un mes. Si no se retira el arma en un mes desde la notificación, se destruye.",
+      "**Munición de bala explosiva.** La definición del banco es munición de uso militar cuya bala contiene una carga que explota por impacto.",
+      "**Munición.** El cartucho incluye la vaina.",
+      "**Arma inutilizada.** Todos sus componentes esenciales han sido inutilizados.",
+      "**Arma de un solo tiro.** La definición excluye un cargador adaptado.",
+      "**Coleccionista.** Puede dedicarse a reunir solo componentes esenciales de armas.",
+      "**Desmilitarización.** Es la denominación de la transformación de un arma de guerra en otra civil."
+    ],
+    "trampas_examen": [
+      "**1890 y 1899.** La fecha de referencia para arma antigua y 6ª.2 es 1 de enero de 1890. El banco marca como falsa la fecha de 1899.",
+      "**Réplica y reproducción.** La réplica puede confundir por su apariencia. La reproducción copia características, aptitudes y posibilidades de uso.",
+      "**Coleccionar y usar.** La posesión de colección se documenta mediante inscripción. Para usar las armas de 6ª.2 del supuesto se exige autorización especial y certificado individual de un Banco Oficial de Pruebas.",
+      "**Adquirir y tener en depósito.** Cien cartuchos anuales por arma corta antigua reproducida es un límite de adquisición. Doscientos cartuchos para reproducciones largas es un límite de depósito."
+    ],
+    "tablas_resumen": [
+      {
+        "titulo": "Colección y plazos examinados",
+        "columnas": [
+          "Supuesto",
+          "Referencia"
+        ],
+        "filas": [
+          [
+            "Arma antigua",
+            "Modelo o fabricación anterior al 1 de enero de 1890"
+          ],
+          [
+            "Custodia de reproducción corta",
+            "Como mínimo clase III, UNE EN 1143-1"
+          ],
+          [
+            "Adquisición para reproducción corta antigua",
+            "Hasta cien cartuchos anuales por arma corta"
+          ],
+          [
+            "Depósito para reproducción larga antigua",
+            "Hasta doscientos cartuchos"
+          ],
+          [
+            "Devolución acordada de un arma retirada por infracción de caza",
+            "Un mes desde la notificación para retirarla"
+          ]
+        ]
+      }
+    ]
+  }
+]
