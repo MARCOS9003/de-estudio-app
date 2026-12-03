@@ -2,5 +2,8 @@
 node_modules/
 .DS_Store
 /data/pdfs/
+/backend/.clasp.json
+/.clasp.json
+/backend/.sync-local.json
 __pycache__/
 

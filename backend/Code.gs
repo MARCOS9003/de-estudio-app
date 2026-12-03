@@ -6,7 +6,9 @@ function doPost(request) {
     const props = PropertiesService.getScriptProperties()
     if (!code || code !== props.getProperty('USER_CODE') || !Array.isArray(events) || events.length > 50) return reply({ok:false})
     lock.waitLock(20000)
-    const book = SpreadsheetApp.openById(props.getProperty('SHEET_ID'))
+    const sheetId = props.getProperty('SHEET_ID')
+    const book = sheetId ? SpreadsheetApp.openById(sheetId) : SpreadsheetApp.getActiveSpreadsheet()
+    if (!book) return reply({ok:false})
     const sheet = book.getSheetByName('Progreso') || book.insertSheet('Progreso')
     const saved = new Map()
     if (sheet.getLastRow()) for (const [line] of sheet.getRange(1,1,sheet.getLastRow(),1).getValues()) {

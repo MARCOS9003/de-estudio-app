@@ -2,7 +2,9 @@ const $=s=>document.querySelector(s),main=$('main'),esc=s=>String(s??'').replace
 const [Q,T]=await Promise.all(['questions','temario'].map(n=>fetch('data/'+n+'.json').then(r=>r.json())))
 const db=await new Promise((resolve,reject)=>{let r=indexedDB.open(location.pathname.replace(/index.html$/,'')+'de-demo',1);r.onupgradeneeded=()=>['state','sync_outbox'].forEach(k=>r.result.createObjectStore(k));r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})
 const read=(k,all=false)=>new Promise((resolve,reject)=>{let s=db.transaction(k).objectStore(k),r=all?s.getAll():s.get(1);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error)})
+const defaultSyncUrl='https://script.google.com/macros/s/AKfycbwKSgQg0SHAMwGl8keuNxIyHw3DMhLZMdbN2fpKHHYT6b_58OaA0YZ4mwwNUsDtnM3X/exec'
 let s=await read('state')||{events:[],pass:80,streak:2,theme:'Sistema',url:'',code:''},page='Inicio',filter='Todas',order='Secuencial',tables=false,busy=false,status='',stats,history
+if(!s.url&&!s.code&&!s.syncConfigured)s.url=defaultSyncUrl
 function save(add=[],remove=[]){
  const tx=db.transaction(['state','sync_outbox'],'readwrite'),o=tx.objectStore('sync_outbox')
  tx.objectStore('state').put(s,1);remove.forEach(id=>o.delete(id));add.forEach(e=>o.put(e,e.id))
@@ -108,8 +110,9 @@ document.onchange=async e=>{
  merge(v.events);Object.assign(s,{pass:v.pass,streak:v.streak,theme:v.theme});save(s.events);status='Importación completada';render();sync()}catch{alert('Archivo incompatible')}
 }
 document.onsubmit=e=>{e.preventDefault();let url=$('#url').value.trim(),code=$('#code').value.trim()
- if((url||code)&&(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(url)||code.length<16))return alert('Revisa la URL /exec y el código privado.')
- Object.assign(s,{url,code,theme:$('#theme').value,pass:+$('#pass').value,streak:+$('#streak').value});status='Ajustes guardados';save(s.events);render();sync()}
+ const hasCustomEndpoint=url&&url!==defaultSyncUrl
+ if((hasCustomEndpoint||code)&&(!/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(url)||code.length<16))return alert('Revisa la URL /exec y el código privado.')
+ Object.assign(s,{url,code,syncConfigured:true,theme:$('#theme').value,pass:+$('#pass').value,streak:+$('#streak').value});status='Ajustes guardados';save(url&&code?s.events:[]);render();sync()}
 addEventListener('online',sync);document.addEventListener('visibilitychange',()=>{if(!document.hidden){tick();sync()}})
 matchMedia('(prefers-color-scheme:dark)').onchange=()=>{if(s.theme==='Sistema')render()}
 setInterval(tick,1000);setInterval(()=>{if(!document.hidden)sync()},120000)
